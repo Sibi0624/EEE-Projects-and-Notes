@@ -1,4 +1,4 @@
-# ECE Projects and Notes
+# EEE Projects and Notes
 
 This repository contains useful resources for Electronics and Communication Engineering (ECE) students.
 
