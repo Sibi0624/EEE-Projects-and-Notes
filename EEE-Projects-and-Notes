@@ -1,0 +1,19 @@
+EEE-Projects-and-Notes/
+│
+├── Projects/
+│   ├── Arduino/
+│   ├── Embedded-Systems/
+│   ├── IoT/
+│
+├── Notes/
+│   ├── Analog-Communication/
+│   ├── Digital-Electronics/
+│   ├── Signals-and-Systems/
+│
+├── Code/
+│   ├── C-Programs/
+│   ├── Python/
+│
+├── Mini-Projects/
+│
+└── README.md
